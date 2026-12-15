@@ -1,31 +1,21 @@
-# 模型省钱体检
+# ai-cost-checkup-free
 
-一个免费的模型口体检工具：不用任何凭证、不花一分钱，一分钟给你一张诊断卡——你现在用的模型口有没有断供风险、有没有更省钱的选择、额度账本怎么读。
+> Free Model Cost Checkup — an Agent skill package compliant with the `SKILL.md` specification.
 
-## 装上能帮你做什么
+Free model channel checkup: no credentials needed. Get a diagnosis card — your current channel, a cheaper tier if one exists, three free-channel risks — plus a tutorial on reading your usage ledger. Diagnosis only, always free.
 
-- 看清你的任务卡／自动化卡现在锁的是什么模型口（认配置 id 不认显示名，避免"显示名一样、背后两个口"的坑）；
-- 找出锁贵了的卡：有没有更便宜的口没跟上；
-- 提前告诉你免费口的三个风险（额度用完即断、限免窗口随时到期、倍率随平台调整），别让长任务半途而废；
-- 附一份额度账本解读教程，教你看懂官方不公开的免费额度到底吃了多少。
+## What this skill does
 
-## 怎么用
+Free model channel checkup: no credentials needed. Get a diagnosis card — your current channel, a cheaper tier if one exists, three free-channel risks — plus a tutorial on reading your usage ledger. Diagnosis only, always free.
 
-```bash
-# ① 跑体检：只读本机配置缓存和本地账本，零凭证、零消耗
-python3 "$SKILL_DIR/scripts/model_rates.py"
+## Usage
 
-# ② 看额度账本（可选深查）
-python3 "$SKILL_DIR/scripts/model_rates.py" --quota
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-# ③ 出选型建议卡（可选）
-python3 "$SKILL_DIR/scripts/model_rates.py" --advice
-```
+## About
 
-输出两段：全部模型倍率表（本机实读）＋所有活卡逐一核对。标记含义：`[!]` 免费口断供风险、`[$]` 有更省钱档、`[?]` 倍率未知。退出码：0 正常、1 有免费口卡、2 有更省钱档、3 兼有。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
-## 这是一份诊断，不是代你改配置
+---
 
-只给建议清单、不替你改任何卡；倍率和额度一律以本机实读为准，读不到就明说，不编数字。
-
-详细用法见 `SKILL.md`，额度账本教程见 `references/checkup_tutorial.md`，输入输出示例见 `references/输入输出示例.md`。
+See [SKILL.md](SKILL.md) for the full capability description.
